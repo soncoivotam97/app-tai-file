@@ -5,7 +5,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <application
         android:label="Tải File"
-        android:icon="@android:drawable/stat_sys_download_done"
+                android:icon="@drawable/ic_logo"
         android:usesCleartextTraffic="true"
         android:theme="@android:style/Theme.DeviceDefault">
         <activity android:name=".MainActivity" android:exported="true">
